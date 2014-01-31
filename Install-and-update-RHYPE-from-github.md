@@ -28,5 +28,4 @@ The R package 'devtools' provides an installation routine for source packages fr
 Use devtools to download and install RHYPE from github directly.
 
 `install_github("rcapell/RHYPE@master", password = "")`
-
-`library("devtools")`
+not tested yet, might work without password/user, but maybe one needs a github account.
