@@ -1,4 +1,17 @@
-The local installation involves two steps.
+There are two options: either you install the compiled binary (windows) or bundle (linux), or you install from source using the 'devtools' package.
+
+
+### From package file
+
+For the package installation, go to the 'package' folder in the github repo, download either zip (win) or tar.gz (lin) file and install with
+
+`install.packages(pkgs = "path/to/your/file", repos = NULL)`
+
+or alternatively with the local package installation routine of your R GUI.
+
+### From source
+
+The local installation of the source involves two steps.
 
 **Step 1:**
 
