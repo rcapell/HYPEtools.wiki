@@ -1,5 +1,5 @@
-Welcome to the RHYPE Wiki pages
+**Welcome to the RHYPE Wiki pages**
 
-Here you can 
+Here you can:
 
 [Read how to install the provided source package in R](Install-RHYPE-from-github)
