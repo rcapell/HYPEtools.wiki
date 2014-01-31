@@ -3,11 +3,12 @@ There are two options: either you install the compiled binary (windows) or bundl
 
 ### From package file
 
-For the package installation, go to the RHYPE repository, download either zip (win) or tar.gz (lin) file and install with
+For the package installation, go to the [RHYPE repo](github.com/rcapell/RHYPE), and download as zip file (grey button in lower right corner of the page). Unzip the downloaded repo and install either zip or tar.gz file in the 'package' folder with R command:
 
 `install.packages(pkgs = "path/to/your/file", repos = NULL)`
+ (alternatively use the local package installation routine of your R GUI.)
 
-or alternatively with the local package installation routine of your R GUI.
+`library("devtools")`
 
 ### From source
 
@@ -15,7 +16,7 @@ The local installation of the source involves two steps.
 
 **Step 1:**
 
-The R package 'devtools' provides an installation routine for source packages from github. Install (if it is not installed on your machine yet) and load the package library with
+The R package 'devtools' provides an installation routine for source packages from github. Install (if it is not installed on your machine yet) and load the package library with R command
 
 `install.packages(pkgs = "devtools")`
 
