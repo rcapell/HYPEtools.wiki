@@ -2,4 +2,4 @@
 
 Here you can:
 
-[Read how to install the provided source package in R](Install-RHYPE-from-github)
+[Read how to install the provided source and package in R](Install-RHYPE-from-github)
