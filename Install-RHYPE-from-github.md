@@ -1,9 +1,9 @@
-There are two options: either you install the compiled binary (windows) or bundle (linux), or you install from source using the 'devtools' package.
+There are two options: either you install the compiled binary (windows) or bundle (linux), or you install from source using the 'devtools' package. The second option requires Rtools to be installed under Windows (see the R homepage for details on how to do that). Under Linux, this should work an existing R installation out of the box (to be confirmed).
 
 
 ### From package file
 
-For the package installation, go to the 'package' folder in the github repo, download either zip (win) or tar.gz (lin) file and install with
+For the package installation, go to the RHYPE repository, download either zip (win) or tar.gz (lin) file and install with
 
 `install.packages(pkgs = "path/to/your/file", repos = NULL)`
 
