@@ -7,15 +7,15 @@ RHYPE is an add-on package to the [R software environment](http://www.r-project.
 
 The latest version of RHYPE contains the following functions:
 
-AllUpstreamSubids	Find All Upstream SUBIDs
-DirectUpstreamSubids	Find Direct Upstream SUBIDs, with Flow Fractions
-ExtractFreq	Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve
-ReadBasinOutput	Read a Basin Output File
-ReadBranchData	Read a 'BranchData.txt' file
-ReadCropData	Read a 'CropData.txt' file
-ReadGeoClass	Read a 'GeoClass.txt' File
-ReadGeoData	Read a 'GeoData.txt' file
-ReadPar	Read a 'par.txt' file
-ReadXobs	Read an 'Xobs.txt' file
-WriteGeoData	Write a 'GeoData.txt' file
-WritePar	Write a 'par.txt' File
+`AllUpstreamSubids`	Find All Upstream SUBIDs  
+`DirectUpstreamSubids`	Find Direct Upstream SUBIDs, with Flow Fractions  
+ExtractFreq	Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve  
+ReadBasinOutput	Read a Basin Output File  
+ReadBranchData	Read a 'BranchData.txt' file  
+ReadCropData	Read a 'CropData.txt' file  
+ReadGeoClass	Read a 'GeoClass.txt' File  
+ReadGeoData	Read a 'GeoData.txt' file  
+ReadPar	Read a 'par.txt' file  
+ReadXobs	Read an 'Xobs.txt' file  
+WriteGeoData	Write a 'GeoData.txt' file  
+WritePar	Write a 'par.txt' File  
