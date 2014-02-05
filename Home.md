@@ -2,7 +2,7 @@
 
 RHYPE is an add-on package to the [R software environment](http://www.r-project.org/), providing functions to work with the hydrological model [HYPE](http://hype.sourceforge.net/). HYPE and RHYPE are projects taken by the [Swedish Meteorological and Hydrological Institute (SMHI)](http://www.smhi.se/).
 
-[Read how to install the provided source and package in R](Install-and-Update-RHYPE-from-github).
+[Here](Install-and-Update-RHYPE-from-github) you can read how to install the provided sources or package in R.
 
 
 The latest version of RHYPE contains the following functions:
