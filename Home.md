@@ -5,7 +5,7 @@ RHYPE is an add-on package to the [R software environment](http://www.r-project.
 [Here](Install-and-Update-RHYPE-from-github) you can read how to install the provided sources or package in R.
 
 
-The latest version of RHYPE contains the following functions:
+The latest packaged version of RHYPE (0.1-2) contains the following functions:
 
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `ConvertDischarge` Calculate Specific Discharge  
@@ -16,7 +16,14 @@ The latest version of RHYPE contains the following functions:
 `ReadCropData`  Read a 'CropData.txt' file  
 `ReadGeoClass`  Read a 'GeoClass.txt' File  
 `ReadGeoData`  Read a 'GeoData.txt' file  
+`ReadLakeData` Read a 'LakeData.txt' file  
+`ReadMapOutput`  Read a Map Output file  
 `ReadPar`  Read a 'par.txt' file  
+`ReadPTQobs`  Read 'Pobs.txt', 'Tobs.txt', or 'Qobs.txt' files  
+`ReadTimeOutput`  Read a Time Output File  
 `ReadXobs`  Read an 'Xobs.txt' file  
+`WriteGeoData`  Write a 'GeoData.txt' file  
+`WriteBranchData`  Write a 'BranchData.txt' file  
+`WriteGeoClass`  Write a 'GeoClass.txt' file  
 `WriteGeoData`  Write a 'GeoData.txt' file  
 `WritePar`  Write a 'par.txt' File  
