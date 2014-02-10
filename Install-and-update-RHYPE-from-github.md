@@ -9,7 +9,6 @@ For the package installation, go to the RHYPE repo (e.g. using the blue link on 
 `install.packages(pkgs = "path/to/your/file", repos = NULL)`
  (alternatively use the local package installation routine of your R GUI.)
 
-`library("devtools")`
 
 ### From source
 
