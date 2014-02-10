@@ -8,6 +8,7 @@ RHYPE is an add-on package to the [R software environment](http://www.r-project.
 The latest version of RHYPE contains the following functions:
 
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
+'ConvertDischarge' Calculate Specific Discharge  
 `DirectUpstreamSubids`  Find Direct Upstream SUBIDs, with Flow Fractions  
 `ExtractFreq`  Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve  
 `ReadBasinOutput`  Read a Basin Output File  
