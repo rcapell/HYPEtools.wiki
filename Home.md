@@ -5,12 +5,13 @@ RHYPE is an add-on package to the [R software environment](http://www.r-project.
 [Here](Install-and-Update-RHYPE-from-github) you can read how to install the provided sources or package in R.
 
 
-The latest packaged version of RHYPE (0.1-2) contains the following functions:
+The latest packaged version of RHYPE (0.2-1) contains the following functions:
 
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `ConvertDischarge` Calculate Specific Discharge  
 `DirectUpstreamSubids`  Find Direct Upstream SUBIDs, with Flow Fractions  
 `ExtractFreq`  Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve  
+`PlotMapOutput`  Plot function for HYPE map results.  
 `ReadBasinOutput`  Read a Basin Output File  
 `ReadBranchData`  Read a 'BranchData.txt' file  
 `ReadCropData`  Read a 'CropData.txt' file  
@@ -22,8 +23,10 @@ The latest packaged version of RHYPE (0.1-2) contains the following functions:
 `ReadPTQobs`  Read 'Pobs.txt', 'Tobs.txt', or 'Qobs.txt' files  
 `ReadTimeOutput`  Read a Time Output File  
 `ReadXobs`  Read an 'Xobs.txt' file  
-`WriteGeoData`  Write a 'GeoData.txt' file  
+`WriteBasinOutput`  Write a basin output '[SUBID].txt' file  
 `WriteBranchData`  Write a 'BranchData.txt' file  
 `WriteGeoClass`  Write a 'GeoClass.txt' file  
 `WriteGeoData`  Write a 'GeoData.txt' file  
 `WritePar`  Write a 'par.txt' File  
+`WriteTimeOutput`  Write a 'timeXXXX.txt' file  
+`WriteXobs`  Write an 'Xobs.txt' File  
