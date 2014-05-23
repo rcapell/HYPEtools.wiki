@@ -4,7 +4,7 @@ Updating to newer versions probably involves the same steps (to be confirmed). M
 
 ### From package file
 
-For the package installation, go to the RHYPE repo (e.g. using the blue link on top of this page), and download as zip file (grey button in lower right corner of the page). Unzip the downloaded repo and install either the zip (Windows) or tar.gz (Linux) file with the highest version number in the 'package' folder with R command:
+For the package installation, go to the RHYPE repo (e.g. using the blue link on top of this page), and download as zip file (grey button in lower right corner of the page) OR download a github RHYPE release zip file. **Please read note below!** Unzip the downloaded repo and install either the zip (Windows) or tar.gz (Linux) file with the highest version number in the 'package' folder with R command:
 
 `install.packages(pkgs = "path/to/your/file", repos = NULL)`
  (alternatively use the local package installation routine of your R GUI.)
