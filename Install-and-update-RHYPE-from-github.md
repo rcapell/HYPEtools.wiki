@@ -9,6 +9,7 @@ For the package installation, go to the RHYPE repo (e.g. using the blue link on 
 `install.packages(pkgs = "path/to/your/file", repos = NULL)`
  (alternatively use the local package installation routine of your R GUI.)
 
+**NOTE: You MUST unzip the downloaded zip file first, in case of github releases it has the same name as the installable RHYPE binary zip, but it is a source file archive.**
 
 ### From source
 
