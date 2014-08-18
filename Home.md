@@ -5,7 +5,7 @@ RHYPE is an add-on package to the [R software environment](http://www.r-project.
 [Here](Install-and-Update-RHYPE-from-github) you can read how to install the provided sources or package in R.
 
 
-The latest packaged version of RHYPE (0.2-3) contains the following functions:
+The latest packaged version of RHYPE (0.2-4) contains the following functions:
 
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `BoxplotSLClasses`  Box plots of SLC distributions  
