@@ -1,10 +1,10 @@
-**There are two options:** either you install the binary package (Windows) or source package (Linux), or you install from source using the 'devtools' package. The second option requires Rtools to be installed under Windows (see the R homepage for details on how to do that). Under Linux, this works with an existing R installation out of the box.
+**There are two options:** either you install the latest RHYPE release as binary package (Windows) or source package (Linux), or you install the latest development snapshot from source using the 'devtools' package. The second option requires Rtools to be installed under Windows (see the R homepage for details on how to do that). Under Linux, this works with an existing R installation out of the box.
 
 Updating to newer versions probably involves the same steps (to be confirmed). Make sure to unload installed versions of RHYPE first, e.g. using `detach("package:RHYPE", unload = T)`
 
 ### From package file
 
-For the package installation, simply download the latest release from the RHYPE repo: [Releases](https://github.com/rcapell/RHYPE/releases), and download either the binary release (zip file) or source release (tar.gz file). Install on your machine with R command:
+For the package installation, simply download the latest release from the RHYPE repo: [Releases](https://github.com/rcapell/RHYPE/releases), and download either the binary release (zip file, Windows) or source release (tar.gz file, Linux). Install on your machine with R command:
 
 `install.packages(pkgs = "path/to/your/downloaded/file", repos = NULL)`
 
