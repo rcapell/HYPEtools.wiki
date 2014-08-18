@@ -13,6 +13,8 @@ The latest packaged version of RHYPE (0.2-3) contains the following functions:
 `ConvertDischarge`  Calculate Specific Discharge  
 `DirectUpstreamSubids`  Find Direct Upstream SUBIDs, with Flow Fractions  
 `ExtractFreq`  Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve  
+`GroupSLCClasses`  Calculate grouped sums for SLC classes in a GeoData file
+`PlotDurationCurve`  Plot duration curves
 `PlotMapOutput`  Plot function for HYPE map results.  
 `ReadBasinOutput`  Read a Basin Output File  
 `ReadBranchData`  Read a 'BranchData.txt' file  
