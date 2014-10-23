@@ -6,7 +6,7 @@ RHYPE is an add-on package to the [R software environment](http://www.r-project.
 
 
 The latest packaged version of RHYPE (0.2-4) contains the following functions:
-
+`AllDownstreamSubids()`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `BoxplotSLClasses`  Box plots of SLC distributions  
 `CleanSLClasses`  Clean Soil-Landuse classes (SLCs) from small fractions  
@@ -14,8 +14,10 @@ The latest packaged version of RHYPE (0.2-4) contains the following functions:
 `DirectUpstreamSubids`  Find Direct Upstream SUBIDs, with Flow Fractions  
 `ExtractFreq`  Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve  
 `GroupSLCClasses`  Calculate grouped sums for SLC classes in a GeoData file  
+`MergeXobs()`  Merge two Xobs data frames  
+`OutletIds()`  Find Outlet IDs  
 `PlotDurationCurve`  Plot duration curves  
-`PlotMapOutput`  Plot function for HYPE map results.  
+`PlotMapOutput`  Plot function for HYPE map results  
 `ReadBasinOutput`  Read a Basin Output File  
 `ReadBranchData`  Read a 'BranchData.txt' file  
 `ReadCropData`  Read a 'CropData.txt' file  
