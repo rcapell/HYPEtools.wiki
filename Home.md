@@ -8,16 +8,21 @@ RHYPE is an add-on package to the [R software environment](http://www.r-project.
 The latest packaged version of RHYPE (0.3-0) contains the following functions:
 `AllDownstreamSubids()`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
+`AnnualRegime`  Calculate annual regimes  
 `BoxplotSLClasses`  Box plots of SLC distributions  
 `CleanSLClasses`  Clean Soil-Landuse classes (SLCs) from small fractions  
 `ConvertDischarge`  Calculate Specific Discharge  
 `DirectUpstreamSubids`  Find Direct Upstream SUBIDs, with Flow Fractions  
 `ExtractFreq`  Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve  
 `GroupSLCClasses`  Calculate grouped sums for SLC classes in a GeoData file  
-`MergeXobs()`  Merge two Xobs data frames  
-`OutletIds()`  Find Outlet IDs  
+`HeadwaterSubids`  Find all headwater SUBIDs of a model domain  
+`MapRegionalSources`  Map regional irrigation source connection as spatial lines  
+`MergeXobs`  Merge two Xobs data frames  
+`OutletIds`  Find Outlet IDs  
+`OutletSubids`  Find all Outlet SUBIDs of a model domain  
 `PlotDurationCurve`  Plot duration curves  
 `PlotMapOutput`  Plot function for HYPE map results  
+`ReadAquiferData`  Read an 'AquiferData.txt' file  
 `ReadBasinOutput`  Read a Basin Output File  
 `ReadBranchData`  Read a 'BranchData.txt' file  
 `ReadCropData`  Read a 'CropData.txt' file  
@@ -25,6 +30,7 @@ The latest packaged version of RHYPE (0.3-0) contains the following functions:
 `ReadGeoData`  Read a 'GeoData.txt' file  
 `ReadLakeData` Read a 'LakeData.txt' file  
 `ReadMapOutput`  Read a Map Output file  
+`ReadMgmtData`  Read a 'MgmtData.txt' file  
 `ReadPar`  Read a 'par.txt' file  
 `ReadPmsf`  Read a 'pmsf.txt' file  
 `ReadPTQobs`  Read 'Pobs.txt', 'Tobs.txt', or 'Qobs.txt' files  
@@ -34,12 +40,15 @@ The latest packaged version of RHYPE (0.3-0) contains the following functions:
 `SumUpstreamArea`  Calculate upstream area sums  
 `UpstreamObs`  Upstream forcing data averages  
 `UpstreamSLCClasses`  Calculate SLC class fractions of all upstream areas  
+`WriteAquiferData`  Write an 'AquiferData.txt' file  
 `WriteBasinOutput`  Write a basin output '[SUBID].txt' file  
 `WriteBranchData`  Write a 'BranchData.txt' file  
 `WriteGeoClass`  Write a 'GeoClass.txt' file  
 `WriteGeoData`  Write a 'GeoData.txt' file  
 `WriteLakeData`  Write a 'LakeData.txt' file  
+`WriteMgmtData`  Write a 'MgmtData.txt' file  
 `WritePar`  Write a 'par.txt' File  
 `WritePmsf`  Write a 'pmsf.txt' file  
+`WritePTQobs`  Write 'Pobs.txt', 'Tobs.txt', or 'Qobs.txt' files  
 `WriteTimeOutput`  Write a 'timeXXXX.txt' file  
 `WriteXobs`  Write an 'Xobs.txt' File  
