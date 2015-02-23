@@ -1,6 +1,8 @@
-**There are two options:** either you install the latest RHYPE release as binary package (Windows) or source package (Linux), or you install the latest development snapshot from source using the 'devtools' package. The second option requires Rtools to be installed under Windows (see the R homepage for details on how to do that). Under Linux, this works with an existing R installation out of the box.
+**There are two options:** either you install the latest RHYPE release as binary package (Windows) or source package (Linux), or you install the latest development snapshot from source using the 'devtools' package. The second option requires Rtools to be installed under Windows (see the R homepage for details on how to do that). Under Linux, this works with an existing R installation out of the box. Under MacOS, only the second option has been tested and works if a gfortran-4.8 compiler is installed, these two commands have been tested to get and install a working gfortran version on MacOS (from a [stackoverflow answer](http://stackoverflow.com/questions/23916219/os-x-package-installation-depends-on-gfortran-4-8)):
+`curl -O http://r.research.att.com/libs/gfortran-4.8.2-darwin13.tar.bz2`
+`sudo tar fvxz gfortran-4.8.2-darwin13.tar.bz2 -C /`
 
-Updating to newer versions probably involves the same steps (to be confirmed). Make sure to unload installed versions of RHYPE first, e.g. using `detach("package:RHYPE", unload = T)`
+Updating to newer versions involves the same steps. Make sure to first unload installed versions of RHYPE in running instances of R, e.g. using `detach("package:RHYPE", unload = T)`
 
 ### From package file
 
