@@ -5,7 +5,7 @@ RHYPE is an add-on package to the [R software environment](http://www.r-project.
 [Here](Install-and-Update-RHYPE-from-github) you can read how to install the provided sources or package in R.
 
 
-The latest packaged version of RHYPE (0.3-1) contains the following functions:
+The latest packaged version of RHYPE (0.3-2) contains the following functions:
 `AllDownstreamSubids()`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `AnnualRegime`  Calculate annual regimes  
@@ -13,6 +13,7 @@ The latest packaged version of RHYPE (0.3-1) contains the following functions:
 `CleanSLClasses`  Clean Soil-Landuse classes (SLCs) from small fractions  
 `ConvertDischarge`  Calculate Specific Discharge  
 `DirectUpstreamSubids`  Find Direct Upstream SUBIDs, with Flow Fractions  
+`EquallySpacedObs`  Create an equally spaced time series from irregular observations  
 `ExtractFreq`  Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve  
 `GroupSLCClasses`  Calculate grouped sums for SLC classes in a GeoData file  
 `HeadwaterSubids`  Find all headwater SUBIDs of a model domain  
@@ -38,6 +39,8 @@ The latest packaged version of RHYPE (0.3-1) contains the following functions:
 `ReadXobs`  Read an 'Xobs.txt' file  
 `SumSLClasses`  Calculate sums of SLC classes in a GeoData file  
 `SumUpstreamArea`  Calculate upstream area sums  
+`UpstreamGeoData`  Calculate upstream sums and averages of selected GeoData contents  
+`UpstreamGroupSLCClasses  Calculate area-weighted upstream averages of grouped SLC class fractions  
 `UpstreamObs`  Upstream forcing data averages  
 `UpstreamSLCClasses`  Calculate SLC class fractions of all upstream areas  
 `WriteAquiferData`  Write an 'AquiferData.txt' file  
