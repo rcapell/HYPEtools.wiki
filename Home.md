@@ -40,7 +40,7 @@ The latest packaged version of RHYPE (0.3-2) contains the following functions:
 `SumSLClasses`  Calculate sums of SLC classes in a GeoData file  
 `SumUpstreamArea`  Calculate upstream area sums  
 `UpstreamGeoData`  Calculate upstream sums and averages of selected GeoData contents  
-`UpstreamGroupSLCClasses  Calculate area-weighted upstream averages of grouped SLC class fractions  
+`UpstreamGroupSLCClasses`  Calculate area-weighted upstream averages of grouped SLC class fractions  
 `UpstreamObs`  Upstream forcing data averages  
 `UpstreamSLCClasses`  Calculate SLC class fractions of all upstream areas  
 `WriteAquiferData`  Write an 'AquiferData.txt' file  
