@@ -5,7 +5,7 @@ RHYPE is an add-on package to the [R software environment](http://www.r-project.
 [Here](Install-and-Update-RHYPE-from-github) you can read how to install the provided sources or package in R.
 
 
-The latest packaged version of RHYPE (0.3-2) contains the following functions:
+The latest packaged version of RHYPE (0.3-3) contains the following functions:
 `AllDownstreamSubids()`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `AnnualRegime`  Calculate annual regimes  
@@ -37,6 +37,7 @@ The latest packaged version of RHYPE (0.3-2) contains the following functions:
 `ReadPTQobs`  Read 'Pobs.txt', 'Tobs.txt', or 'Qobs.txt' files  
 `ReadTimeOutput`  Read a Time Output File  
 `ReadXobs`  Read an 'Xobs.txt' file  
+`SortGeoData`  Sort a GeoData dataframe in downstream order  
 `SumSLClasses`  Calculate sums of SLC classes in a GeoData file  
 `SumUpstreamArea`  Calculate upstream area sums  
 `UpstreamGeoData`  Calculate upstream sums and averages of selected GeoData contents  
