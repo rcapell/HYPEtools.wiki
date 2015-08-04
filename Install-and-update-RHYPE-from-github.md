@@ -13,6 +13,11 @@ For the package installation, simply download the latest release from the RHYPE 
 
 Alternatively use the local package installation routine of your R GUI.
 
+Use the same command for updating. There should be no problems, but to be safe you can remove previously installed versions before installing the new one by running this command:
+
+`remove.packages("RHYPE")`
+
+**Always unload RHYPE before updating. Close all running R processe and start a new instance to be safe.**
 
 ### From source
 
