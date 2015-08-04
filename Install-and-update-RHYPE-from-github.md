@@ -17,7 +17,7 @@ Use the same command for updating. There should be no problems, but to be safe y
 
 `remove.packages("RHYPE")`
 
-**Always unload RHYPE before updating. Close all running R processe and start a new instance to be safe.**
+**Always unload RHYPE before updating.** Close all running R processes and start a new instance to be safe.
 
 ### From source
 
