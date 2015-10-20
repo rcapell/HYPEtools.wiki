@@ -5,7 +5,7 @@
 
 Updating to newer versions involves the same steps. Make sure to first unload installed versions of RHYPE in running instances of R, e.g. using `detach("package:RHYPE", unload = T)`
 
-### From package file
+### Option 1: From package file
 
 For the package installation, simply download the latest release from the RHYPE repo: [Releases](https://github.com/rcapell/RHYPE/releases), and download either the binary release (zip file, Windows) or source release (tar.gz file, Linux). Install on your machine with R command:
 
@@ -19,7 +19,7 @@ Use the same command for updating. There should be no problems, but to be safe y
 
 **Always unload RHYPE before updating.** Close all running R processes and start a new instance to be safe.
 
-### From source
+### Option 2: From source
 
 The local installation of the source involves two steps.
 
