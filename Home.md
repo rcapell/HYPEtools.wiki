@@ -5,7 +5,7 @@ RHYPE is an add-on package to the [R software environment](http://www.r-project.
 [Here](Install-and-Update-RHYPE-from-github) you can read how to install the provided sources or package in R.
 
 
-The latest packaged version of RHYPE (0.3-6) contains the following functions:
+The latest packaged version of RHYPE (0.3-7) contains the following functions:
 `AllDownstreamSubids()`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `AnnualRegime`  Calculate annual regimes  
@@ -21,6 +21,8 @@ The latest packaged version of RHYPE (0.3-6) contains the following functions:
 `MergeXobs`  Merge two Xobs data frames  
 `OutletIds`  Find Outlet IDs  
 `OutletSubids`  Find all Outlet SUBIDs of a model domain  
+`PlotAnnualRegime`  Plot annual regimes  
+`PlotBasinOutput`  Plot a suite of evaluation plots from a HYPE basin output file  
 `PlotDurationCurve`  Plot duration curves  
 `PlotMapOutput`  Plot function for HYPE map results  
 `ReadAquiferData`  Read an 'AquiferData.txt' file  
@@ -34,6 +36,7 @@ The latest packaged version of RHYPE (0.3-6) contains the following functions:
 `ReadMgmtData`  Read a 'MgmtData.txt' file  
 `ReadPar`  Read a 'par.txt' file  
 `ReadPmsf`  Read a 'pmsf.txt' file  
+`ReadPointSourceData`  Read a 'PointSourceData.txt' file  
 `ReadPTQobs`  Read 'Pobs.txt', 'Tobs.txt', or 'Qobs.txt' files  
 `ReadTimeOutput`  Read a Time Output File  
 `ReadXobs`  Read an 'Xobs.txt' file  
@@ -43,6 +46,7 @@ The latest packaged version of RHYPE (0.3-6) contains the following functions:
 `UpstreamGeoData`  Calculate upstream sums and averages of selected GeoData contents  
 `UpstreamGroupSLCClasses`  Calculate area-weighted upstream averages of grouped SLC class fractions  
 `UpstreamObs`  Upstream forcing data averages  
+`UpstreamPointSources`  Summarize point source emissions of all upstream areas  
 `UpstreamSLCClasses`  Calculate SLC class fractions of all upstream areas  
 `WriteAquiferData`  Write an 'AquiferData.txt' file  
 `WriteBasinOutput`  Write a basin output '[SUBID].txt' file  
