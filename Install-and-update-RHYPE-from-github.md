@@ -25,7 +25,7 @@ The local installation of the source involves two steps.
 
 **Step 1:**
 
-The R package [devtools](https://github.com/hadley/devtools‎) provides an installation routine for source packages from github. Install (if it is not installed on your machine yet) and load the package library with R command
+The R package [devtools](https://cran.r-project.org/web/packages/devtools/README.html‎) provides an installation routine for source packages from github. Install (if it is not installed on your machine yet) and load the package library with R command
 
 `install.packages(pkgs = "devtools")`
 
