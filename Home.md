@@ -1,10 +1,11 @@
-**RHYPE Wiki pages**
-
+# RHYPE Wiki pages
+## Summary
 RHYPE is an add-on package to the [R software environment](http://www.r-project.org/), providing functions to work with the hydrological model [HYPE](http://hype.sourceforge.net/). HYPE and RHYPE are projects developed by the [Swedish Meteorological and Hydrological Institute (SMHI)](http://www.smhi.se/en).
 
-[Here](Install-and-Update-RHYPE-from-github) you can read how to install the provided sources or package in R.
+## Installation
+[Here you can read how to install the provided sources or package in R.](Install-and-Update-RHYPE-from-github)
 
-
+## Contents
 The latest packaged version of RHYPE (0.3-7) contains the following functions:
 `AllDownstreamSubids()`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
@@ -19,6 +20,7 @@ The latest packaged version of RHYPE (0.3-7) contains the following functions:
 `HeadwaterSubids`  Find all headwater SUBIDs of a model domain  
 `MapRegionalSources`  Map regional irrigation source connection as spatial lines  
 `MergeXobs`  Merge two Xobs data frames  
+`NSE.HypeSingleVar`  Nash-Sutcliffe Efficiency  
 `OutletIds`  Find Outlet IDs  
 `OutletSubids`  Find all Outlet SUBIDs of a model domain  
 `PlotAnnualRegime`  Plot annual regimes  
@@ -39,6 +41,7 @@ The latest packaged version of RHYPE (0.3-7) contains the following functions:
 `ReadPointSourceData`  Read a 'PointSourceData.txt' file  
 `ReadPTQobs`  Read 'Pobs.txt', 'Tobs.txt', or 'Qobs.txt' files  
 `ReadTimeOutput`  Read a Time Output File  
+`ReadWsOutput`  Read optimisation simulation results  
 `ReadXobs`  Read an 'Xobs.txt' file  
 `SortGeoData`  Sort a GeoData dataframe in downstream order  
 `SumSLClasses`  Calculate sums of SLC classes in a GeoData file  
