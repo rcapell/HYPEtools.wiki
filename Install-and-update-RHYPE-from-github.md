@@ -4,7 +4,7 @@
 
 ***
 
-### Preliminaries
+## Preliminaries
 
 RHYPE currently depends on one package ('hydroGOF') and imports two more ('sp', 'pbapply'). Install them from CRAN before installing RHYPE, if do not already have them:
 
@@ -17,7 +17,7 @@ RHYPE currently depends on one package ('hydroGOF') and imports two more ('sp', 
 
 ***
 
-### Option 1: From package file
+## Option 1: From package file
 
 **Option 1 is recommended for standard users.**
 
@@ -35,7 +35,7 @@ Use the same command for updating. There should be no problems, but to be safe y
 
 ***
 
-### Option 2: From source
+## Option 2: From source
 
 Option 2 provides quick access to the latest development stage of the package using the 'devtools' package. Typically, you would use this only if you agreed with me to test some new functionality.
 
