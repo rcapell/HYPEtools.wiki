@@ -1,10 +1,6 @@
-Two options described below.
-
-**Option 1 is recommended for standard users.**
-
-Option 2 provides quick access to the latest development stage of the package using the 'devtools' package. Typically, you would use this only if you agreed with me to test some new functionality.
  
-**Updating to newer versions** involves the same steps. Make sure to first unload installed versions of RHYPE in running instances of R; the easiest way is to close and restart R.
+**Updating to newer versions** involves the same steps as installing. Make sure to first unload installed versions of RHYPE in running instances of R; the easiest way to do this is to close and restart R.
+
 
 ### Preliminaries
 
@@ -14,7 +10,10 @@ RHYPE currently depends on one package ('hydroGOF') and imports two more ('sp', 
 `install.packages(pkgs = "pbapply")`
 `install.packages(pkgs = "hydroGOF")`
 
+
 ### Option 1: From package file
+
+**Option 1 is recommended for standard users.**
 
 For the package installation, simply download the latest release from the RHYPE repo: [Releases](https://github.com/rcapell/RHYPE/releases), and download either the binary release (zip file, Windows) or source release (tar.gz file, Linux). Install on your machine with R command:
 
@@ -29,6 +28,8 @@ Use the same command for updating. There should be no problems, but to be safe y
 **Always unload RHYPE before updating.** Close all running R processes and start a new instance to be safe.
 
 ### Option 2: From source
+
+Option 2 provides quick access to the latest development stage of the package using the 'devtools' package. Typically, you would use this only if you agreed with me to test some new functionality.
 
 This option requires Rtools to be installed under Windows (see the R homepage for details on how to do that). Under Linux, this works with an existing R installation out of the box. Under MacOS, only the second option has been tested and works if a gfortran-4.8 compiler is installed, these two commands have been tested to get and install a working gfortran version on MacOS (from a [stackoverflow answer](http://stackoverflow.com/questions/23916219/os-x-package-installation-depends-on-gfortran-4-8)):
 
