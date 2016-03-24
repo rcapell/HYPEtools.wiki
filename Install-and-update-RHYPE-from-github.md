@@ -2,14 +2,20 @@
 **Updating to newer versions** involves the same steps as installing. Make sure to first unload installed versions of RHYPE in running instances of R; the easiest way to do this is to close and restart R.
 
 
+***
+
 ### Preliminaries
 
 RHYPE currently depends on one package ('hydroGOF') and imports two more ('sp', 'pbapply'). Install them from CRAN before installing RHYPE, if do not already have them:
 
 `install.packages(pkgs = "sp")`
+
 `install.packages(pkgs = "pbapply")`
+
 `install.packages(pkgs = "hydroGOF")`
 
+
+***
 
 ### Option 1: From package file
 
@@ -26,6 +32,8 @@ Use the same command for updating. There should be no problems, but to be safe y
 `remove.packages("RHYPE")`
 
 **Always unload RHYPE before updating.** Close all running R processes and start a new instance to be safe.
+
+***
 
 ### Option 2: From source
 
