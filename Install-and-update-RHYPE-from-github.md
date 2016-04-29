@@ -6,7 +6,7 @@
 
 ## Preliminaries
 
-RHYPE currently depends on one package ('hydroGOF') and imports two more ('sp', 'pbapply'). Install them from CRAN before installing RHYPE, if do not already have them:
+RHYPE currently depends on one package ('hydroGOF') and imports two more ('sp', 'pbapply'). Install them from CRAN before installing RHYPE, if you do not already have them:
 
 `install.packages(pkgs = "sp")`
 
