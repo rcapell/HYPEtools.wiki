@@ -18,7 +18,7 @@ RHYPE currently depends on one package ('hydroGOF') and imports three more ('sp'
 
 ## Option 1: From package file
 
-**Option 1 is recommended for standard users.**
+**This option is recommended for standard users.**
 
 For the package installation, simply download the latest release from the RHYPE repo: [Releases](https://github.com/rcapell/RHYPE/releases), and download either the binary release (zip file, Windows) or source release (tar.gz file, Linux). Install on your machine with R command:
 
