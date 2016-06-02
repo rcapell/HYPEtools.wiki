@@ -8,11 +8,9 @@
 
 RHYPE currently depends on one package ('hydroGOF') and imports three more ('sp', 'pbapply', 'data.table'). Install them from CRAN before installing RHYPE, if you do not already have them:
 
-`install.packages(pkgs = "sp")`
-
-`install.packages(pkgs = "pbapply")`
-
-`install.packages(pkgs = "hydroGOF")`
+`install.packages(pkgs = "sp")`  
+`install.packages(pkgs = "pbapply")`  
+`install.packages(pkgs = "hydroGOF")`  
 `install.packages(pkgs = "data.table")`
 
 
