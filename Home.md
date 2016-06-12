@@ -6,7 +6,7 @@ RHYPE is an add-on package to the [R software environment](http://www.r-project.
 [Here you can read how to install the provided sources or package in R.](Install-and-Update-RHYPE-from-github)
 
 ## Contents
-The latest packaged version of RHYPE (0.3-7) contains the following functions:
+The latest packaged version of RHYPE (0.4-0) contains the following functions:
 `AllDownstreamSubids()`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `AnnualRegime`  Calculate annual regimes  
@@ -18,28 +18,40 @@ The latest packaged version of RHYPE (0.3-7) contains the following functions:
 `ExtractFreq`  Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve  
 `GroupSLCClasses`  Calculate grouped sums for SLC classes in a GeoData file  
 `HeadwaterSubids`  Find all headwater SUBIDs of a model domain  
+`HypeMultiVar`  HypeMultiVar arrays  
+`HypeSingleVar`  HypeSingleVar arrays  
+`HypeXobs`  HypeXobs data frames  
 `MapRegionalSources`  Map regional irrigation source connection as spatial lines  
 `MergeXobs`  Merge two Xobs data frames  
 `NSE.HypeSingleVar`  Nash-Sutcliffe Efficiency  
 `OutletIds`  Find Outlet IDs  
 `OutletSubids`  Find all Outlet SUBIDs of a model domain  
+`pbias.HypeSingleVar`  Percent bias  
 `PlotAnnualRegime`  Plot annual regimes  
 `PlotBasinOutput`  Plot a suite of evaluation plots from a HYPE basin output file  
 `PlotDurationCurve`  Plot duration curves  
 `PlotMapOutput`  Plot function for HYPE map results  
+`PlotMapPoints`  Plot function for mapped point information  
+`r.HypeSingleVar`  Pearson product-moment correlation coefficient r  
+`ReadAllsim`  Read an 'allsim.txt' file  
 `ReadAquiferData`  Read an 'AquiferData.txt' file  
 `ReadBasinOutput`  Read a Basin Output File  
 `ReadBranchData`  Read a 'BranchData.txt' file  
 `ReadCropData`  Read a 'CropData.txt' file  
+`ReadDamData`  Read HYPE data files  
+`ReadDescription`  Read a 'description.txt' file  
 `ReadGeoClass`  Read a 'GeoClass.txt' File  
 `ReadGeoData`  Read a 'GeoData.txt' file  
+`ReadGlacierData`  Read HYPE data files  
 `ReadLakeData` Read a 'LakeData.txt' file  
 `ReadMapOutput`  Read a Map Output file  
 `ReadMgmtData`  Read a 'MgmtData.txt' file  
+`ReadOptpar`  Read an 'optpar.txt' file  
 `ReadPar`  Read a 'par.txt' file  
 `ReadPmsf`  Read a 'pmsf.txt' file  
 `ReadPointSourceData`  Read a 'PointSourceData.txt' file  
 `ReadPTQobs`  Read 'Pobs.txt', 'Tobs.txt', or 'Qobs.txt' files  
+`ReadSubass`  Read a 'subassX.txt' file  
 `ReadTimeOutput`  Read a Time Output File  
 `ReadWsOutput`  Read optimisation simulation results  
 `ReadXobs`  Read an 'Xobs.txt' file  
@@ -54,12 +66,15 @@ The latest packaged version of RHYPE (0.3-7) contains the following functions:
 `WriteAquiferData`  Write an 'AquiferData.txt' file  
 `WriteBasinOutput`  Write a basin output '[SUBID].txt' file  
 `WriteBranchData`  Write a 'BranchData.txt' file  
+`WriteCropData`  Read HYPE data files  
+`WriteDamData`  Read HYPE data files  
 `WriteGeoClass`  Write a 'GeoClass.txt' file  
 `WriteGeoData`  Write a 'GeoData.txt' file  
 `WriteLakeData`  Write a 'LakeData.txt' file  
 `WriteMgmtData`  Write a 'MgmtData.txt' file  
 `WritePar`  Write a 'par.txt' File  
 `WritePmsf`  Write a 'pmsf.txt' file  
+`WritePointSourceData`  Read HYPE data files  
 `WritePTQobs`  Write 'Pobs.txt', 'Tobs.txt', or 'Qobs.txt' files  
 `WriteTimeOutput`  Write a 'timeXXXX.txt' file  
 `WriteXobs`  Write an 'Xobs.txt' File  
