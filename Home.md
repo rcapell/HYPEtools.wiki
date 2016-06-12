@@ -1,12 +1,12 @@
-# RHYPE package
+# HYPEtools package
 ## Summary
-RHYPE is an add-on package to the [R software environment](http://www.r-project.org/), providing functions to work with the hydrological model [HYPE](http://hype.sourceforge.net/). HYPE and RHYPE are projects developed by the [Swedish Meteorological and Hydrological Institute (SMHI)](http://www.smhi.se/en).
+HYPEtools is an add-on package to the [R software environment](http://www.r-project.org/), providing functions to work with the hydrological model [HYPE](http://hype.sourceforge.net/). HYPE and HYPEtools are projects developed by the [Swedish Meteorological and Hydrological Institute (SMHI)](http://www.smhi.se/en).
 
 ## Installation
-[Here you can read how to install the provided sources or package in R.](Install-and-Update-RHYPE-from-github)
+[Here you can read how to install the provided sources or package in R.](Install-and-Update-HYPEtools-from-github)
 
 ## Contents
-The latest packaged version of RHYPE (0.4-0) contains the following functions:
+The latest packaged version of HYPEtools (0.4-0) contains the following functions:
 `AllDownstreamSubids()`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `AnnualRegime`  Calculate annual regimes  
