@@ -1,12 +1,12 @@
  
-**Updating to newer versions** involves the same steps as installing. Make sure to first unload installed versions of RHYPE in running instances of R; the easiest way to do this is to close and restart R.
+**Updating to newer versions** involves the same steps as installing. Make sure to first unload installed versions of HYPEtools in running instances of R; the easiest way to do this is to close and restart R.
 
 
 ***
 
 ## Preliminaries
 
-RHYPE currently depends on one package ('hydroGOF') and imports three more ('sp', 'pbapply', 'data.table'). Install them from CRAN before installing RHYPE, if you do not already have them:
+HYPEtools currently depends on one package ('hydroGOF') and imports three more ('sp', 'pbapply', 'data.table'). Install them from CRAN before installing HYPEtools, if you do not already have them:
 
 `install.packages(pkgs = "sp")`  
 `install.packages(pkgs = "pbapply")`  
@@ -20,7 +20,7 @@ RHYPE currently depends on one package ('hydroGOF') and imports three more ('sp'
 
 **This option is recommended for standard users.**
 
-For the package installation, simply download the latest release from the RHYPE repo: [Releases](https://github.com/rcapell/RHYPE/releases), and download either the binary release (zip file, Windows) or source release (tar.gz file, Linux). Install on your machine with R command:
+For the package installation, simply download the latest release from the HYPEtools repo: [Releases](https://github.com/rcapell/HYPEtools/releases), and download either the binary release (zip file, Windows) or source release (tar.gz file, Linux). Install on your machine with R command:
 
 `install.packages(pkgs = "path/to/your/downloaded/file", repos = NULL)`
 
@@ -28,9 +28,9 @@ Alternatively use the local package installation routine of your R GUI.
 
 Use the same command for updating. There should be no problems, but to be safe you can remove previously installed versions before installing the new one by running this command:
 
-`remove.packages("RHYPE")`
+`remove.packages("HYPEtools")`
 
-**Always unload RHYPE before updating.** Close all running R processes and start a new instance to be safe.
+**Always unload HYPEtools before updating.** Close all running R processes and start a new instance to be safe.
 
 ***
 
@@ -55,7 +55,7 @@ The R package [devtools](https://cran.r-project.org/web/packages/devtools/README
 
 **Step 2:**
 
-Use devtools to download and install RHYPE from github directly.
+Use devtools to download and install HYPEtools from github directly.
 
-`install_github("rcapell/RHYPE@master")`
+`install_github("rcapell/HYPEtools@master")`
 Tested under Linux, no account with Github needed.
