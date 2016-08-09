@@ -10,8 +10,8 @@ The latest packaged version of HYPEtools (0.4-0) contains the following function
 `AllDownstreamSubids()`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `AnnualRegime`  Calculate annual regimes  
-`BoxplotSLClasses`  Box plots of SLC distributions  
-`CleanSLClasses`  Clean Soil-Landuse classes (SLCs) from small fractions  
+`BoxplotSLCClasses`  Box plots of SLC distributions  
+`CleanSLCClasses`  Clean Soil-Landuse classes (SLCs) from small fractions  
 `ConvertDischarge`  Calculate Specific Discharge  
 `DirectUpstreamSubids`  Find Direct Upstream SUBIDs, with Flow Fractions  
 `EquallySpacedObs`  Create an equally spaced time series from irregular observations  
@@ -56,7 +56,7 @@ The latest packaged version of HYPEtools (0.4-0) contains the following function
 `ReadWsOutput`  Read optimisation simulation results  
 `ReadXobs`  Read an 'Xobs.txt' file  
 `SortGeoData`  Sort a GeoData dataframe in downstream order  
-`SumSLClasses`  Calculate sums of SLC classes in a GeoData file  
+`SumSLCClasses`  Calculate sums of SLC classes in a GeoData file  
 `SumUpstreamArea`  Calculate upstream area sums  
 `UpstreamGeoData`  Calculate upstream sums and averages of selected GeoData contents  
 `UpstreamGroupSLCClasses`  Calculate area-weighted upstream averages of grouped SLC class fractions  
