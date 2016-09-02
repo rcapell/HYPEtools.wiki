@@ -6,18 +6,22 @@ HYPEtools is an add-on package to the [R software environment](http://www.r-proj
 [Here you can read how to install the provided sources or package in R.](Install-and-Update-HYPEtools-from-github)
 
 ## Contents
-The latest packaged version of HYPEtools (0.4-0) contains the following functions:
+The latest packaged version of HYPEtools (0.4-1) contains the following functions:
 `AllDownstreamSubids()`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `AnnualRegime`  Calculate annual regimes  
+`BarplotUpstreamClasses`  Bar plots of upstream-averaged classes of HYPE sub-basins  
 `BoxplotSLCClasses`  Box plots of SLC distributions  
 `CleanSLCClasses`  Clean Soil-Landuse classes (SLCs) from small fractions  
 `ConvertDischarge`  Calculate Specific Discharge  
+`CustomColors`  Custom color ramp palettes: ColBlues, ColDiffGeneric, ColDiffTemp, ColGreens, ColNitr, ColPhos, ColPrec, ColPurples, ColQ, ColReds, ColTemp, ColYOB  
 `DirectUpstreamSubids`  Find Direct Upstream SUBIDs, with Flow Fractions  
 `EquallySpacedObs`  Create an equally spaced time series from irregular observations  
 `ExtractFreq`  Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve  
 `GroupSLCClasses`  Calculate grouped sums for SLC classes in a GeoData file  
 `HeadwaterSubids`  Find all headwater SUBIDs of a model domain  
+`HypeDataExport`  Write HYPE data files:  
+`HypeDataImport`  Read HYPE data files:  
 `HypeMultiVar`  HypeMultiVar arrays  
 `HypeSingleVar`  HypeSingleVar arrays  
 `HypeXobs`  HypeXobs data frames  
@@ -29,9 +33,11 @@ The latest packaged version of HYPEtools (0.4-0) contains the following function
 `pbias.HypeSingleVar`  Percent bias  
 `PlotAnnualRegime`  Plot annual regimes  
 `PlotBasinOutput`  Plot a suite of evaluation plots from a HYPE basin output file  
+`PlotBasinSummary`  Plot a summary of model results for a single sub-basin  
 `PlotDurationCurve`  Plot duration curves  
 `PlotMapOutput`  Plot function for HYPE map results  
 `PlotMapPoints`  Plot function for mapped point information  
+`PlotSimObsRegime`  Plot annual regimes of simulated and observed variables  
 `r.HypeSingleVar`  Pearson product-moment correlation coefficient r  
 `ReadAllsim`  Read an 'allsim.txt' file  
 `ReadAquiferData`  Read an 'AquiferData.txt' file  
