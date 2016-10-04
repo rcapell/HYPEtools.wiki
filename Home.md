@@ -6,7 +6,7 @@ HYPEtools is an add-on package to the [R software environment](http://www.r-proj
 [Here you can read how to install the provided sources or package in R.](Install-and-Update-HYPEtools-from-github)
 
 ## Contents
-The latest packaged version of HYPEtools (0.4-1) contains the following functions:
+The latest packaged version of HYPEtools (0.4-2) contains the following functions:
 `AllDownstreamSubids()`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `AnnualRegime`  Calculate annual regimes  
