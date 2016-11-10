@@ -30,6 +30,7 @@ The latest packaged version of HYPEtools (0.4-3) contains the following function
 `MapRegionalSources`  Map regional irrigation source connection as spatial lines  
 `MergeXobs`  Merge two Xobs data frames  
 `NSE.HypeSingleVar`  Nash-Sutcliffe Efficiency  
+`OptimisedClasses`  Get optimised classes from an imported optpar.txt file  
 `OutletIds`  Find Outlet IDs  
 `OutletSubids`  Find all Outlet SUBIDs of a model domain  
 `pbias.HypeSingleVar`  Percent bias  
