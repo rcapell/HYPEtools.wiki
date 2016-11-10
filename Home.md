@@ -6,19 +6,21 @@ HYPEtools is an add-on package to the [R software environment](http://www.r-proj
 [Here you can read how to install the provided sources or package in R.](Install-and-Update-HYPEtools-from-github)
 
 ## Contents
-The latest packaged version of HYPEtools (0.4-2) contains the following functions:
-`AllDownstreamSubids()`  Find All Downstream SUBIDs  
+The latest packaged version of HYPEtools (0.4-3) contains the following functions and S3 methods:
+`AllDownstreamSubids`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `AnnualRegime`  Calculate annual regimes  
 `BarplotUpstreamClasses`  Bar plots of upstream-averaged classes of HYPE sub-basins  
 `BoxplotSLCClasses`  Box plots of SLC distributions  
 `CleanSLCClasses`  Clean Soil-Landuse classes (SLCs) from small fractions  
 `ConvertDischarge`  Calculate Specific Discharge  
+`CreateOptpar`  Create an optpar list  
 `CustomColors`  Custom color ramp palettes: ColBlues, ColDiffGeneric, ColDiffTemp, ColGreens, ColNitr, ColPhos, ColPrec, ColPurples, ColQ, ColReds, ColTemp, ColYOB  
 `DirectUpstreamSubids`  Find Direct Upstream SUBIDs, with Flow Fractions  
 `EquallySpacedObs`  Create an equally spaced time series from irregular observations  
 `ExtractFreq`  Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve  
 `GroupSLCClasses`  Calculate grouped sums for SLC classes in a GeoData file  
+`GwRetention`  Calculate groundwater retention of nutrients  
 `HeadwaterSubids`  Find all headwater SUBIDs of a model domain  
 `HypeDataExport`  Write HYPE data files:  
 `HypeDataImport`  Read HYPE data files:  
@@ -46,6 +48,7 @@ The latest packaged version of HYPEtools (0.4-2) contains the following function
 `ReadCropData`  Read a 'CropData.txt' file  
 `ReadDamData`  Read HYPE data files  
 `ReadDescription`  Read a 'description.txt' file  
+`ReadForcKey`  Read HYPE data files  
 `ReadGeoClass`  Read a 'GeoClass.txt' File  
 `ReadGeoData`  Read a 'GeoData.txt' file  
 `ReadGlacierData`  Read HYPE data files  
@@ -74,10 +77,12 @@ The latest packaged version of HYPEtools (0.4-2) contains the following function
 `WriteBranchData`  Write a 'BranchData.txt' file  
 `WriteCropData`  Read HYPE data files  
 `WriteDamData`  Read HYPE data files  
+`WriteForcKey`  Write HYPE data files  
 `WriteGeoClass`  Write a 'GeoClass.txt' file  
 `WriteGeoData`  Write a 'GeoData.txt' file  
 `WriteLakeData`  Write a 'LakeData.txt' file  
 `WriteMgmtData`  Write a 'MgmtData.txt' file  
+`WriteOptpar`  Write an 'optpar.txt' File  
 `WritePar`  Write a 'par.txt' File  
 `WritePmsf`  Write a 'pmsf.txt' file  
 `WritePointSourceData`  Read HYPE data files  
