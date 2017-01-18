@@ -6,7 +6,7 @@
 
 ## Preliminaries
 
-HYPEtools currently depends on one package ('hydroGOF') and imports three more ('sp', 'pbapply', 'data.table'). Install them from CRAN before installing HYPEtools, if you do not already have them:
+HYPEtools currently depends on one package ('hydroGOF') and imports three more ('sp', 'pbapply', 'data.table'). Install them from CRAN before installing HYPEtools if you do not already have them:
 
 `install.packages(pkgs = "sp")`  
 `install.packages(pkgs = "pbapply")`  
