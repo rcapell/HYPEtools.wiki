@@ -93,4 +93,4 @@ The latest packaged version of HYPEtools (0.4-3) contains the following function
 
 ## Function dependencies
 Package-internal function dependencies.
-![](https://github.com/rcapell/HYPEtools.wiki.git/images/flowchart_HYPEtools_function_dependencies.png)
+![Fail](https://github.com/rcapell/HYPEtools.wiki.git/images/flowchart_HYPEtools_function_dependencies.png)
