@@ -90,3 +90,7 @@ The latest packaged version of HYPEtools (0.4-3) contains the following function
 `WritePTQobs`  Write 'Pobs.txt', 'Tobs.txt', or 'Qobs.txt' files  
 `WriteTimeOutput`  Write a 'timeXXXX.txt' file  
 `WriteXobs`  Write an 'Xobs.txt' File  
+
+## Function dependencies
+Package-internal function dependencies.
+![](https://github.com/rcapell/HYPEtools.wiki.git/images/flowchart_HYPEtools_function_dependencies.png)
