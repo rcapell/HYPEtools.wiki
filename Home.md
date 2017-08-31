@@ -6,7 +6,7 @@ HYPEtools is an add-on package to the [R software environment](http://www.r-proj
 [Here you can read how to install the provided sources or package in R.](Install-and-Update-HYPEtools-from-github)
 
 ## Contents
-The latest packaged version of HYPEtools (0.4-3) contains the following functions and S3 methods:
+The latest packaged version of HYPEtools (0.4-4) contains the following functions and S3 methods:
 `AllDownstreamSubids`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `AnnualRegime`  Calculate annual regimes  
@@ -82,6 +82,7 @@ The latest packaged version of HYPEtools (0.4-3) contains the following function
 `WriteGeoClass`  Write a 'GeoClass.txt' file  
 `WriteGeoData`  Write a 'GeoData.txt' file  
 `WriteLakeData`  Write a 'LakeData.txt' file  
+`WriteMapOutput`  Write a 'mapXXXX.txt' file  
 `WriteMgmtData`  Write a 'MgmtData.txt' file  
 `WriteOptpar`  Write an 'optpar.txt' File  
 `WritePar`  Write a 'par.txt' File  
