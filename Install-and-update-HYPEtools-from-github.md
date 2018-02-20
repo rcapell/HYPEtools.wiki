@@ -22,7 +22,7 @@ HYPEtools currently depends on one package ('hydroGOF') and imports three more (
 
 For the package installation, simply download the latest release from the HYPEtools repo: [Releases](https://github.com/rcapell/HYPEtools/releases), and download either the binary release (zip file, Windows) or source release (tar.gz file, Linux). Install on your machine with R command:
 
-`install.packages(pkgs = "path/to/your/downloaded/file", repos = NULL)`
+`install.packages(pkgs = "/path/to/your/downloaded/file", repos = NULL)`
 
 Alternatively use the local package installation routine of your R GUI.
 
