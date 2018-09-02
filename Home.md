@@ -6,7 +6,7 @@ HYPEtools is an add-on package to the [R software environment](http://www.r-proj
 [Here you can read how to install the provided sources or package in R.](Install-and-Update-HYPEtools-from-github)
 
 ## Contents
-The latest packaged version of HYPEtools (0.4-4) contains the following functions and S3 methods:
+The latest packaged version of HYPEtools (0.4-5) contains the following functions and S3 methods:
 `AllDownstreamSubids`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `AnnualRegime`  Calculate annual regimes  
@@ -19,6 +19,7 @@ The latest packaged version of HYPEtools (0.4-4) contains the following function
 `DirectUpstreamSubids`  Find Direct Upstream SUBIDs, with Flow Fractions  
 `EquallySpacedObs`  Create an equally spaced time series from irregular observations  
 `ExtractFreq`  Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve  
+`ExtractStats`  Extract statistics from time series  
 `GroupSLCClasses`  Calculate grouped sums for SLC classes in a GeoData file  
 `GwRetention`  Calculate groundwater retention of nutrients  
 `HeadwaterSubids`  Find all headwater SUBIDs of a model domain  
