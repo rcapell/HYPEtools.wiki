@@ -9,9 +9,16 @@
 HYPEtools currently depends on one package ('hydroGOF') and imports three more ('sp', 'pbapply', 'data.table'). Install them from CRAN before installing HYPEtools if you do not already have them:
 
 `install.packages(pkgs = "sp")`  
-`install.packages(pkgs = "pbapply")`  
-`install.packages(pkgs = "hydroGOF")`  
-`install.packages(pkgs = "data.table")`
+`install.packages(pkgs = "data.table")`  
+`install.packages(pkgs = "dplyr")`  
+`install.packages(pkgs = "htmlwidgets")`
+`install.packages(pkgs = "hydroGOF")`
+`install.packages(pkgs = "leaflet")`
+`install.packages(pkgs = "leaflet.extras")`
+`install.packages(pkgs = "mapview")`
+`install.packages(pkgs = "ncdf4")`
+`install.packages(pkgs = "pbapply")`
+`install.packages(pkgs = "sf")`
 
 
 ***
