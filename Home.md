@@ -18,6 +18,7 @@ The latest packaged version of HYPEtools (0.4-6) contains the following function
 `ConvertDischarge`  Calculate Specific Discharge  
 `CreateOptpar`  Create an optpar list  
 `CustomColors`  Custom color ramp palettes: ColBlues, ColDiffGeneric, ColDiffTemp, ColGreens, ColNitr, ColPhos, ColPrec, ColPurples, ColQ, ColReds, ColTemp, ColYOB  
+`datetime`  Quickly query and set HYPE-specific attributes  
 `DirectUpstreamSubids`  Find Direct Upstream SUBIDs, with Flow Fractions  
 `EquallySpacedObs`  Create an equally spaced time series from irregular observations  
 `ExtractFreq`  Extract quantiles for use in a frequency distribution plot, e.g. a flow duration curve  
@@ -25,17 +26,24 @@ The latest packaged version of HYPEtools (0.4-6) contains the following function
 `GroupSLCClasses`  Calculate grouped sums for SLC classes in a GeoData file  
 `GwRetention`  Calculate groundwater retention of nutrients  
 `HeadwaterSubids`  Find all headwater SUBIDs of a model domain  
-`HypeDataExport`  Write HYPE data files:  
-`HypeDataImport`  Read HYPE data files:  
+`HypeAttrAccess`  Quickly query and set HYPE-specific attributes  
+`HypeDataExport`  Write HYPE data files (collective help page for Write* functions)  
+`HypeDataImport`  Read HYPE data files (collective help page for Read* functions)  
+`HypeGeoData`  HypeGeoData data frames  
 `HypeMultiVar`  HypeMultiVar arrays  
 `HypeSingleVar`  HypeSingleVar arrays  
+`hypeunit`  Quickly query and set HYPE-specific attributes  
 `HypeXobs`  HypeXobs data frames  
 `MapRegionalSources`  Map regional irrigation source connection as spatial lines  
+`merge.HypeGeoData`  Merge HypeGeoData object  
 `MergeXobs`  Merge two Xobs data frames  
 `NSE.HypeSingleVar`  Nash-Sutcliffe Efficiency  
+`obsid`  Quickly query and set HYPE-specific attributes  
 `OptimisedClasses`  Get optimised classes from an imported optpar.txt file  
 `OutletIds`  Find Outlet IDs  
+`OutletNearObs`  Find outlet-near observations in HYPE observation data files.  
 `OutletSubids`  Find all Outlet SUBIDs of a model domain  
+`outregid`  Quickly query and set HYPE-specific attributes  
 `pbias.HypeSingleVar`  Percent bias  
 `PlotAnnualRegime`  Plot annual regimes  
 `PlotBasinOutput`  Plot a suite of evaluation plots from a HYPE basin output file  
@@ -59,23 +67,29 @@ The latest packaged version of HYPEtools (0.4-6) contains the following function
 `ReadLakeData` Read a 'LakeData.txt' file  
 `ReadMapOutput`  Read a Map Output file  
 `ReadMgmtData`  Read a 'MgmtData.txt' file  
+`ReadOutregions`  Read HYPE data files  
 `ReadOptpar`  Read an 'optpar.txt' file  
 `ReadPar`  Read a 'par.txt' file  
 `ReadPmsf`  Read a 'pmsf.txt' file  
 `ReadPointSourceData`  Read a 'PointSourceData.txt' file  
 `ReadPTQobs`  Read 'Pobs.txt', 'Tobs.txt', or 'Qobs.txt' files  
+`ReadSimass`  Read a 'simass.txt' file  
 `ReadSubass`  Read a 'subassX.txt' file  
 `ReadTimeOutput`  Read a Time Output File  
 `ReadWsOutput`  Read optimisation simulation results  
 `ReadXobs`  Read an 'Xobs.txt' file  
+`RescaleSLCClasses`  Rescale SLC classes in a GeoData data frame  
 `SortGeoData`  Sort a GeoData dataframe in downstream order  
+`subid`  Quickly query and set HYPE-specific attributes  
 `SumSLCClasses`  Calculate sums of SLC classes in a GeoData file  
 `SumUpstreamArea`  Calculate upstream area sums  
+`timestep`  Quickly query and set HYPE-specific attributes  
 `UpstreamGeoData`  Calculate upstream sums and averages of selected GeoData contents  
 `UpstreamGroupSLCClasses`  Calculate area-weighted upstream averages of grouped SLC class fractions  
 `UpstreamObs`  Upstream forcing data averages  
 `UpstreamPointSources`  Summarize point source emissions of all upstream areas  
 `UpstreamSLCClasses`  Calculate SLC class fractions of all upstream areas  
+`variable`  Quickly query and set HYPE-specific attributes  
 `WriteAquiferData`  Write an 'AquiferData.txt' file  
 `WriteBasinOutput`  Write a basin output '[SUBID].txt' file  
 `WriteBranchData`  Write a 'BranchData.txt' file  
