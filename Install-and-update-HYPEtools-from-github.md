@@ -15,10 +15,12 @@ HYPEtools imports function from a number of packages. Install them from CRAN bef
 `install.packages(pkgs = "hydroGOF")`  
 `install.packages(pkgs = "leaflet")`  
 `install.packages(pkgs = "leaflet.extras")`  
+`install.packages(pkgs = "lubridate")`  
 `install.packages(pkgs = "mapview")`  
 `install.packages(pkgs = "ncdf4")`  
 `install.packages(pkgs = "pbapply")`  
 `install.packages(pkgs = "sf")`  
+`install.packages(pkgs = "stringr")`  
 
 
 ***
