@@ -8,7 +8,10 @@ HYPEtools is an add-on package to the [R software environment](http://www.r-proj
 ## Contents
 HYPEtools contains some 80-odd functions at the moment. To browse its contents, please download the [HYPEtools reference card](files/HYPEtools_refcard.pdf) which provides a grouped overview over all functions in the package.
 
+**[The list below is currently outdated. Please use the reference cardd for a complete function list.]**
+
 The latest packaged version of HYPEtools (0.4-6) contains the following functions and S3 methods:
+
 `AllDownstreamSubids`  Find All Downstream SUBIDs  
 `AllUpstreamSubids`  Find All Upstream SUBIDs  
 `AnnualRegime`  Calculate annual regimes  
