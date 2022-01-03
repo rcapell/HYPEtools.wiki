@@ -56,4 +56,5 @@ Use devtools to download and install HYPEtools from github directly.
 `install_github("rcapell/HYPEtools@master") # Install Without Vignettes`
 
 `install_github("rcapell/HYPEtools@master", build_vignettes = T) # Install With Vignettes`
+
 Tested under Linux, no account with Github needed.
