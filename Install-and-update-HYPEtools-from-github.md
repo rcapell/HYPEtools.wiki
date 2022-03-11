@@ -8,7 +8,7 @@
 
 HYPEtools imports function from a number of packages. Install them from CRAN before installing HYPEtools if you do not already have them:
 
-`install.packages(pkgs = c("sp", "data.table", "dplyr", "htmlwidgets", "hydroGOF", "leaflet", "leaflet.extras", "lubridate", "mapview", "ncdf4", "pbapply", "randomcoloR", "sf", "stringr")`  
+`install.packages(pkgs = c("sp", "data.table", "dplyr", "htmlwidgets", "hydroGOF", "leaflet", "leaflet.extras", "lubridate", "mapview", "ncdf4", "pbapply", "randomcoloR", "sf", "stringr"))`  
 
 ***
 
