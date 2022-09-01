@@ -9,7 +9,9 @@
 HYPEtools imports functions from a number of packages. Install them from CRAN before installing HYPEtools if you do not already have them:
 
 ``` R
-install.packages(pkgs = c("clipr", "data.table", "dplyr", "htmlwidgets", "hydroGOF", "knitr", "leaflet", "leaflet.extras", "mapview", "ncdf4", "pbapply", "rlang", "rmarkdown", "sf", "stringr", "tidyr", "tidyselect"))
+install.packages(pkgs = c("clipr", "data.table", "dplyr", "htmlwidgets", "hydroGOF", "knitr", "leaflet", 
+                          "leaflet.extras", "mapview", "ncdf4", "pbapply", "rlang", "rmarkdown", "sf", 
+                          "stringr", "tidyr", "tidyselect"))
 ```  
 
 ***
@@ -20,13 +22,17 @@ install.packages(pkgs = c("clipr", "data.table", "dplyr", "htmlwidgets", "hydroG
 
 For the package installation, simply download the latest release from the HYPEtools repo: [Releases](https://github.com/rcapell/HYPEtools/releases), and download either the binary release (zip file, Windows) or source release (tar.gz file, Linux). Install on your machine with R command:
 
-`install.packages(pkgs = "/path/to/your/downloaded/file", repos = NULL)`
+``` R
+install.packages(pkgs = "/path/to/your/downloaded/file", repos = NULL)`
+``` 
 
 Alternatively use the local package installation routine of your R GUI.
 
 Use the same command for updating. There should be no problems, but to be safe you can remove previously installed versions before installing the new one by running this command:
 
-`remove.packages("HYPEtools")`
+``` R
+remove.packages("HYPEtools")`
+``` 
 
 **Always unload HYPEtools before updating.** Close all running R processes and start a new instance to be safe.
 
@@ -47,16 +53,18 @@ The local installation of the source involves two steps.
 
 The R package [devtools](https://cran.r-project.org/web/packages/devtools/README.html) provides an installation routine for source packages from github. Install (if it is not installed on your machine yet) and load the package library with R command
 
-`install.packages(pkgs = "devtools")`
-
-`library("devtools")`
+``` R
+install.packages(pkgs = "devtools")
+library("devtools")
+```
 
 **Step 2:**
 
 Use devtools to download and install HYPEtools from github directly.
 
-`install_github("rcapell/HYPEtools@master") # Install Without Vignettes`
-
-`install_github("rcapell/HYPEtools@master", build_vignettes = T) # Install With Vignettes`
+``` R
+install_github("rcapell/HYPEtools@master") # Install Without Vignettes`
+install_github("rcapell/HYPEtools@master", build_vignettes = T) # Install With Vignettes
+```
 
 Tested under Linux, no account with Github needed.
