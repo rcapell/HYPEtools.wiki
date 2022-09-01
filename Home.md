@@ -120,7 +120,7 @@ HYPEtools contains some 80-odd functions at the moment. To browse its contents, 
 `WritePar`  Write a 'par.txt' File  
 `WritePmsf`  Write a 'pmsf.txt' file  
 `WritePointSourceData`  Write HYPE data files  
-`WritePTQobs`  Write 'Pobs.txt', 'Tobs.txt', 'Qobs.txt', and other observation data files  
+`WriteObs`  Write 'Pobs.txt', 'Tobs.txt', 'Qobs.txt', and other observation data files  
 `WriteTimeOutput`  Write a 'timeXXXX.txt' file  
 `WriteXobs`  Write an 'Xobs.txt' File  
 
