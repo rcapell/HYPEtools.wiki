@@ -1,9 +1,17 @@
+<!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/HYPEtools)](https://CRAN.R-project.org/package=HYPEtools)
+[![Conda Version](https://img.shields.io/conda/vn/conda-forge/r-hypetools.svg)](https://anaconda.org/conda-forge/r-hypetools)
+[![R-CMD-check](https://github.com/rcapell/HYPEtools/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/rcapell/HYPEtools/actions/workflows/R-CMD-check.yaml)
+[![License: LGPL v3](https://img.shields.io/badge/License-LGPL_v3-blue.svg)](https://www.gnu.org/licenses/lgpl-3.0)
+<!-- badges: end -->
+
 # HYPEtools package
 ## Summary
 HYPEtools is an add-on package to the [R software environment](http://www.r-project.org/), providing functions to work with the hydrological model [HYPE](http://hype.sourceforge.net/). HYPE and HYPEtools are projects developed by the [Swedish Meteorological and Hydrological Institute (SMHI)](http://www.smhi.se/en).
 
 ## Installation
-[Here you can read how to install the provided sources or package in R.](Install-and-Update-HYPEtools-from-github)
+HYPEtools release versions starting with v1.0.0 are available from CRAN.
+If you want to install the latest development snapshot, [please look for instructions](Install-and-Update-HYPEtools-from-github).
 
 ## Contents
 HYPEtools contains some 80-odd functions at the moment. To browse its contents, please download the [HYPEtools reference card](files/HYPEtools_v1.0.0_refcard.pdf) which provides a grouped overview over all functions in the package.
