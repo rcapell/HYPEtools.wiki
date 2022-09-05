@@ -12,7 +12,7 @@ HYPEtools is an add-on package to the [R software environment](http://www.r-proj
 HYPEtools release versions starting with v1.0.0 are available from CRAN.
 If you want to install the latest development snapshot, [please look here for instructions](Install-and-Update-HYPEtools-from-github).
 
-## Contents
+## Package contents
 HYPEtools contains some 80-odd functions at the moment. To browse its contents, please download the [HYPEtools reference card](files/HYPEtools_v1.0.0_refcard.pdf) which provides a grouped overview over all functions in the package.
 
 
