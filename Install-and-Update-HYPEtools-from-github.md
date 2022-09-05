@@ -1,4 +1,5 @@
- 
+# Install HYPEtools development snapshot
+
 **Updating to newer versions** involves the same steps as installing. Make sure to first unload installed versions of HYPEtools in running instances of R; the easiest way to do this is to close and restart R.
 
 
