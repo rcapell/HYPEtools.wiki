@@ -26,17 +26,11 @@ install.packages(pkgs = c("clipr", "data.table", "dplyr", "htmlwidgets", "hydroG
 
 ***
 
-
-***
-
 ### Install development version from source
 
 Installing the latest development snaphot provides quick access to the latest HYPEtools developments. Typically, you would use this only if you agreed with me to test some new functionality.
 
-**This option requires Rtools to be installed under Windows** (see the R homepage for details on how to do that). Under Linux, this works with an existing R installation out of the box. We haven't tested MacOS recentlyUnder MacOS, only the second option has been tested and works if a gfortran-4.8 compiler is installed, these two commands have been tested to get and install a working gfortran version on MacOS (from a [stackoverflow answer](http://stackoverflow.com/questions/23916219/os-x-package-installation-depends-on-gfortran-4-8)):
-
-    curl -O http://r.research.att.com/libs/gfortran-4.8.2-darwin13.tar.bz2
-    sudo tar fvxz gfortran-4.8.2-darwin13.tar.bz2 -C /
+**This option requires Rtools to be installed under Windows** (see the R homepage for details on how to do that). Under Linux, this works with an existing R installation out of the box. We haven't tested MacOS locally recently, but in CRAN tests, it worked. 
 
 The local installation of the source involves two steps.
 
