@@ -4,7 +4,17 @@
 
 ***
 
-## Preliminaries
+## Install from CRAN
+The easiest way to install HYPEtools is via CRAN using:
+``` R
+install.packages("HYPEtools)
+```  
+
+***
+## Install Development Version
+The latest development version of HYPEtools can also be installed from GitHub by following the instructions below:
+
+### Dependencies
 
 HYPEtools imports functions from a number of packages. Install them from CRAN before installing HYPEtools if you do not already have them:
 
@@ -16,7 +26,7 @@ install.packages(pkgs = c("clipr", "data.table", "dplyr", "htmlwidgets", "hydroG
 
 ***
 
-## Option 1: From package file
+### Install Development Version Option 1: From package file
 
 **This option is recommended for standard users.**
 
@@ -38,7 +48,7 @@ remove.packages("HYPEtools")`
 
 ***
 
-## Option 2: From source
+### Install Development Version Option 2: From source
 
 Option 2 provides quick access to the latest development stage of the package using the 'devtools' package. Typically, you would use this only if you agreed with me to test some new functionality.
 
